@@ -1,0 +1,2 @@
+Coloque aqui as suas imagens de equipamentos.
+Nome do arquivo = nome do jogo em minusculas (ex.: ver LEIA-ME.txt na pasta oficina_imagens).

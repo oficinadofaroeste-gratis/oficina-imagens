@@ -1,0 +1,60 @@
+OFICINA IMAGENS 3.0 - organizador de imagens GRATIS da Oficina Do Faroeste
+==========================================================================
+
+Serve para qualquer cidade RedM: RSG Core ou VORP Core.
+
+O QUE E
+  Um lugar unico e organizado para as imagens da sua cidade (cavalos, carrocas,
+  itens, armas, blips e equipamentos de cavalo), com:
+  - um endereco padrao que qualquer script pode usar
+  - um catalogo dentro do jogo (/imagens) com busca
+  - um comando que mostra o que a sua cidade usa e ainda nao tem imagem (imagens_faltando)
+
+  O SCRIPT VEM SEM IMAGENS. Voce coloca as suas nas pastas.
+
+INSTALAR
+1. Coloque a pasta oficina_imagens dentro de resources.
+   NAO mude o nome da pasta: tem que ser exatamente oficina_imagens.
+2. No server.cfg, coloque ANTES dos scripts que usam as imagens:
+      ensure oficina_imagens
+3. Coloque as suas imagens nas pastas (veja abaixo) e reinicie o servidor.
+   No console aparece quantas imagens ele achou.
+
+ONDE COLOCAR CADA IMAGEM (pasta / o que vai / nome do arquivo)
+  modelos/       cavalos, carrocas, animais e NPCs
+                 nome do modelo em minusculas .webp      ex.: a_c_horse_arabian_white.webp, wagon05x.webp
+  itens/         icones de itens do inventario
+                 nome do item/icone .webp                ex.: consumable_apple.webp
+  armas/         icones das armas                       ex.: weapon_revolver_cattleman.webp
+  blips/         icones dos blips do mapa (.png)        ex.: blip_shop_store.png
+                 (blips/_hashes.json liga o numero do sprite ao nome do icone)
+  equipamentos/  selas, mantas, alforjes, redeas...     codigo da peca .webp
+
+  Use .webp (ou .png nos blips). Nome sempre em minusculas.
+  Errado: modelos/modelos/foto.webp (pasta dentro de pasta).
+  Imagem que nao existir aparece com um icone no lugar. Nada quebra.
+
+  Depois de colocar imagens novas, rode no console: ensure oficina_imagens
+
+ENDERECO DE UMA IMAGEM (para usar em qualquer script / NUI)
+  nui://oficina_imagens/<pasta>/<nome>.webp      (blips terminam em .png)
+  Exemplo: nui://oficina_imagens/modelos/a_c_horse_arabian_white.webp
+  Em Lua (cliente ou servidor): exports.oficina_imagens:Url('modelos', 'a_c_horse_arabian_white')
+  No servidor, para saber se tem: exports.oficina_imagens:Tem('armas', 'weapon_bow')
+
+COMANDOS (admin ou console)
+  /imagens            abre o CATALOGO no jogo com as imagens que voce colocou, com busca.
+                      Clique numa imagem para copiar o endereco dela.
+  imagens_faltando    mostra no console o que a SUA cidade usa e nao tem imagem:
+                      - itens do inventario sem imagem
+                      - armas sem icone
+                      - cavalos e carrocas dos estabulos sem foto
+                      A lista tambem fica salva em oficina_imagens/faltando.txt
+
+O catalogo/catalogo.json e a lista de NOMES conhecidos do jogo (sem imagens).
+O /imagens mostra so as imagens desta lista que voce colocou nas pastas.
+
+Script gratuito: proibido vender, revender ou colocar dentro de scripts pagos.
+Red Dead Redemption 2 pertence a Rockstar Games. Projeto sem ligacao oficial com ela.
+
+Oficina Do Faroeste - https://oficinadofaroeste.shop
