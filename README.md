@@ -63,6 +63,17 @@ if exports.oficina_imagens:Tem('armas', 'weapon_bow') then end
 
 No Discord da Oficina Do Faroeste (link no site).
 
+## Licença
+
+Este script é da **Oficina Do Faroeste** e usa a licença **[CC BY-NC-SA 4.0](LICENSE)** (Creative Commons, uso não comercial).
+
+- ✅ Pode usar de graça no seu servidor
+- ✅ Pode mudar para a sua cidade
+- ✅ Pode repassar, **dando o crédito** à Oficina Do Faroeste e mantendo esta mesma licença
+- ❌ **Não pode vender**, revender nem colocar dentro de scripts pagos
+
+Texto completo: [LICENSE](LICENSE) · https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
+
 ---
 
 Script gratuito: **proibido vender, revender ou colocar dentro de scripts pagos.**
