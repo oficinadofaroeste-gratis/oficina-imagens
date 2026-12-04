@@ -1,54 +1,94 @@
-<p align="center"><img src="banner.webp" alt="Oficina Do Faroeste"></p>
+<p align="center"><img src="banner.webp" alt="Oficina Imagens"></p>
 
-# Oficina Imagens
+<h1 align="center">🖼️ Oficina Imagens</h1>
 
-Organizador **grátis** de imagens para cidades **RedM**, da **Oficina Do Faroeste**. Funciona em **RSG Core** e **VORP Core**.
+<p align="center">
+  <b>O lugar das imagens da sua cidade.</b> Pastas padrão, catálogo no jogo e a lista do que está faltando.<br>
+  <i>Image organizer for RedM (RSG Core and VORP): one standard address for every script. Ships without images.</i>
+</p>
 
-Site: **https://oficinadofaroeste.shop** · Documentação: **https://oficinadofaroeste.shop/docs/oficina-imagens/**
+<p align="center">
+  <img src="https://img.shields.io/badge/RedM-cerulean-b9781f?style=for-the-badge" alt="RedM">
+  <img src="https://img.shields.io/badge/RSG_Core-✔-2e7d32?style=for-the-badge" alt="RSG Core">
+  <img src="https://img.shields.io/badge/VORP_Core-✔-2e7d32?style=for-the-badge" alt="VORP Core">
+  <img src="https://img.shields.io/badge/versão-3.0.0-e8a93c?style=for-the-badge" alt="Versão 3.0.0">
+  <img src="https://img.shields.io/badge/grátis-sem_chave-c8432f?style=for-the-badge" alt="Grátis">
+  <img src="https://img.shields.io/badge/licença-CC_BY--NC--SA_4.0-555?style=for-the-badge" alt="Licença CC BY-NC-SA 4.0">
+</p>
 
-> **O script vem sem imagens.** Ele organiza as imagens que **você** coloca, dá um endereço padrão para todos os scripts usarem e mostra o que está faltando na sua cidade.
+<p align="center">
+  <a href="https://oficinadofaroeste.shop/scripts/oficina-imagens/">🌐 Site</a> ·
+  <a href="https://oficinadofaroeste.shop/docs/oficina-imagens/">📚 Documentação</a> ·
+  <a href="../../releases/latest">⬇️ Baixar</a> ·
+  <a href="https://discord.gg/xFrQa5n6sv">💬 Discord</a>
+</p>
 
-## O que tem
+---
 
-- Pastas prontas e organizadas: `modelos`, `itens`, `armas`, `blips` e `equipamentos`
-- Endereço padrão para qualquer script: `nui://oficina_imagens/<pasta>/<nome>.webp`
-- Catálogo dentro do jogo com busca (`/imagens`): clique e copie o endereço
-- Lista do que a sua cidade usa e ainda não tem imagem (`imagens_faltando`): itens, armas, cavalos e carroças
-- Funções para outros scripts: `Url` e `Tem`
+> 📦 **O script vem sem imagens.** Você coloca as suas nas pastas e todos os scripts que usam o endereço padrão passam a mostrar.
 
-## Download
+## 🛠️ Requisitos
 
-- Aba **[Releases](../../releases/latest)** → `oficina_imagens.zip`, ou
-- Botão verde **Code → Download ZIP**, aqui em cima.
+| | |
+|---|---|
+| 🤠 **rsg-core** ou **vorp_core** | o core da sua cidade |
+| 🖼️ **As suas imagens** | `.webp` (ou `.png` nos blips), nome em minúsculas |
 
-## Como instalar
+## ✨ O que tem
 
-1. Coloque a pasta `oficina_imagens` em `resources` (não mude o nome).
-2. No `server.cfg`, antes dos scripts que usam as imagens:
+### 📁 Pastas padrão
+- `modelos` · `itens` · `armas` · `blips` · `equipamentos`
+- Um endereço só para todos os scripts: coloca a imagem **uma vez** e ela aparece em todos
+
+### 🔎 Catálogo no jogo (`/imagens`)
+- Mostra as imagens que você colocou, separadas por pasta
+- Busca por nome
+- Clique numa imagem e o endereço dela é copiado
+
+### 📋 O que falta (`imagens_faltando`)
+- Lê a sua cidade e lista o que **não tem imagem**:
+  itens do inventário, armas e cavalos/carroças dos estábulos
+- Funciona com `oficina_inventario`, `rsg-inventory` e `vorp_inventory`
+- Salva a lista em `oficina_imagens/faltando.txt`
+
+### 🧑‍💻 Para os seus scripts
+- `Url(pasta, nome)` monta o endereço
+- `Tem(pasta, nome)` diz se a imagem existe
+
+## 📂 Instalação
+
+1. Baixe o **[oficina_imagens.zip](../../releases/latest)** e extraia.
+2. Coloque a pasta `oficina_imagens` em `resources` (**não mude o nome**).
+3. No `server.cfg`, antes dos scripts que usam as imagens:
    ```cfg
    ensure oficina_imagens
    ```
-3. Coloque as suas imagens nas pastas (nome em minúsculas, `.webp`; blips em `.png`).
-4. Reinicie o servidor. No console aparece quantas imagens ele achou.
+4. Coloque as suas imagens nas pastas (tabela abaixo).
+5. Reinicie o servidor. O console diz quantas imagens ele achou. 🎉
 
-| Pasta | O que vai | Exemplo |
+## 🗂️ Onde colocar cada imagem
+
+| Pasta | O que vai | Nome do arquivo |
 |---|---|---|
-| `modelos/` | cavalos, carroças, animais e NPCs (nome do modelo) | `a_c_horse_arabian_white.webp` |
-| `itens/` | ícones de itens | `consumable_apple.webp` |
-| `armas/` | ícones das armas | `weapon_revolver_cattleman.webp` |
-| `blips/` | ícones dos blips do mapa | `blip_shop_store.png` |
-| `equipamentos/` | selas, mantas, alforjes, rédeas (código da peça) | `<codigo>.webp` |
+| `modelos/` | 🐎 cavalos, carroças, animais e NPCs | nome do modelo · `a_c_horse_arabian_white.webp` |
+| `itens/` | 🍞 ícones de itens | nome do item · `consumable_apple.webp` |
+| `armas/` | 🔫 ícones das armas | `weapon_revolver_cattleman.webp` |
+| `blips/` | 📍 ícones dos blips do mapa | `blip_shop_store.png` |
+| `equipamentos/` | 🐴 selas, mantas, alforjes, rédeas | código da peça · `.webp` |
 
-Colocou imagens novas? Rode `ensure oficina_imagens` no console.
+> 💡 Colocou imagens novas? Rode `ensure oficina_imagens` no console.
+> Imagem que não existir aparece com um ícone no lugar: nada quebra.
 
-## Comandos (admin ou console)
+## 🎮 Comandos (admin ou console)
 
 | Comando | O que faz |
 |---|---|
-| `/imagens` | Abre o catálogo no jogo com as imagens que você colocou. Clique numa imagem para copiar o endereço |
-| `imagens_faltando` | Mostra no console o que a sua cidade usa e ainda não tem imagem (itens, armas, cavalos e carroças). Também salva em `oficina_imagens/faltando.txt` |
+| `/imagens` | Abre o catálogo no jogo com as imagens que você colocou |
+| `imagens_faltando` | Lista no console o que a sua cidade usa e ainda não tem imagem |
 
-## Usar em outro script
+Quem pode usar: ace de admin no `server.cfg`, `god`/`admin` no RSG Core ou `admin`/`superadmin` no VORP. O console sempre pode.
+
+## 🧑‍💻 Usar no seu script
 
 ```lua
 -- endereço da imagem (cliente ou servidor)
@@ -56,25 +96,46 @@ local url = exports.oficina_imagens:Url('modelos', 'a_c_horse_arabian_white')
 -- nui://oficina_imagens/modelos/a_c_horse_arabian_white.webp
 
 -- saber se a imagem existe (servidor)
-if exports.oficina_imagens:Tem('armas', 'weapon_bow') then end
+if exports.oficina_imagens:Tem('armas', 'weapon_bow') then
+    -- tem
+end
 ```
 
-## Suporte
+```html
+<!-- direto no HTML / NUI -->
+<img src="nui://oficina_imagens/modelos/a_c_horse_arabian_white.webp">
+<img src="nui://oficina_imagens/blips/blip_shop_store.png">
+```
 
-No Discord da Oficina Do Faroeste (link no site).
+## ❓ Problemas comuns
 
-## Licença
+<details><summary><b>O console diz que as pastas estão vazias</b></summary>
 
-Este script é da **Oficina Do Faroeste** e usa a licença **[CC BY-NC-SA 4.0](LICENSE)** (Creative Commons, uso não comercial).
+O script vem sem imagens. Coloque as suas nas pastas e rode `ensure oficina_imagens`.
+</details>
+
+<details><summary><b>Coloquei a imagem e ela não aparece</b></summary>
+
+Confira o nome (minúsculas, igual ao do jogo), a extensão (`.webp`, ou `.png` nos blips) e se não ficou pasta dentro de pasta (`modelos/modelos/foto.webp`).
+</details>
+
+<details><summary><b>O /imagens não abre</b></summary>
+
+O comando é só para admin. Veja se você tem admin no core ou ace de admin no `server.cfg`.
+</details>
+
+## 🤝 Créditos
+
+- **Oficina Do Faroeste**: código, catálogo e ideia
+- Lista de nomes dos blips (`blips/_hashes.json`): **femga / rdr3_discoveries**
+
+## 📜 Licença
+
+**[CC BY-NC-SA 4.0](LICENSE)** (Creative Commons, uso não comercial).
 
 - ✅ Pode usar de graça no seu servidor
 - ✅ Pode mudar para a sua cidade
 - ✅ Pode repassar, **dando o crédito** à Oficina Do Faroeste e mantendo esta mesma licença
 - ❌ **Não pode vender**, revender nem colocar dentro de scripts pagos
 
-Texto completo: [LICENSE](LICENSE) · https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
-
----
-
-Script gratuito: **proibido vender, revender ou colocar dentro de scripts pagos.**
-Red Dead Redemption 2 pertence à Rockstar Games. Projeto sem ligação oficial com ela.
+<sub>Red Dead Redemption 2 pertence à Rockstar Games. Projeto sem ligação oficial com ela.</sub>
