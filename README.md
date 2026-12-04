@@ -29,7 +29,7 @@
 
 ## 🛠️ Requisitos
 
-| | |
+| Precisa de | Para quê |
 |---|---|
 | 🤠 **rsg-core** ou **vorp_core** | o core da sua cidade |
 | 🖼️ **As suas imagens** | `.webp` (ou `.png` nos blips), nome em minúsculas |
